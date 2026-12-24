@@ -1,0 +1,16 @@
+node_modules/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+state.json
+usage-ledger.jsonl
+control-token
+logs/
+worktrees/
+runtimes/
+native/
+locks/
+coverage/

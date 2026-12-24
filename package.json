@@ -1,0 +1,76 @@
+{
+  "name": "dsh-omnia",
+  "version": "0.3.0",
+  "type": "module",
+  "license": "MIT",
+  "author": "Twofruitsgrape",
+  "description": "Multi-agent collaboration hub for DeepSeek Harness (DSH): orchestrate 21 local coding agents (Claude Code, Codex, Pi, OpenCode, Gemini CLI, Antigravity, CodeBuddy, Cursor, Copilot, ACP) with parallel team workflows, native protocol persistence, isolated Git worktrees, delta handoff, one-click global updates, and a local token usage heatmap.",
+  "homepage": "https://github.com/Twofruitsgrape/dsh-omnia#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Twofruitsgrape/dsh-omnia.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Twofruitsgrape/dsh-omnia/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "multi-agent",
+    "agent-team",
+    "orchestration",
+    "claude-code",
+    "codex",
+    "opencode",
+    "pi",
+    "gemini-cli",
+    "antigravity",
+    "codebuddy",
+    "acp",
+    "git-worktree",
+    "token-usage",
+    "coding-agent"
+  ],
+  "engines": {
+    "node": ">=20",
+    "dsh": ">=0.3.0-rc.1 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "smoke": "node scripts/smoke-runtime.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "mcp",
+    "assets",
+    "locale/*.json",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE",
+    "README.md",
+    "README.zh-CN.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
