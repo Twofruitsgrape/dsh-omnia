@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-Omnia | Multi-Agent Team Hub (Claude Code / Codex / Pi / OpenCode / ACP)",
+    "description": "Multi-agent collaboration hub for DeepSeek Harness (DSH). Orchestrate 21 local coding agents (Claude Code, Codex, Pi, OpenCode, Gemini CLI, Antigravity, CodeBuddy, Cursor, Copilot, ACP) with parallel team workflows, native protocol persistence, isolated Git worktrees, delta handoff, one-click global updates, and a local token usage heatmap.",
+    "detail": "docs/DETAIL.md"
+  }
+}

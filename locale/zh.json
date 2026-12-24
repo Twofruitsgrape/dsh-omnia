@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "dsh-Omnia｜多 Agent 协同与团队中枢（Claude Code / Codex / Pi / OpenCode / ACP）",
+    "description": "一站式接入 21 个本地 AI Coding Agent（DSH、Claude Code、Codex、Pi、OpenCode、Gemini CLI、Antigravity、CodeBuddy、Qoder、Kimi、Qwen、Copilot、Cursor、Kiro、Goose、Cline 等）及任意 ACP/CLI Agent。支持单 Agent 切换、多 Agent 团队并行协作（领队分工确认 + 独立模型与思考强度）、Git 工作树写隔离、跨引擎增量上下文交接、思考与工具卡片原生展开、全局一键安装/更新，以及纯本地 Token 用量热力图。",
+    "detail": "docs/DETAIL.md"
+  }
+}
